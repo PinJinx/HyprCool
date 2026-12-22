@@ -1,0 +1,201 @@
+# HYPRCOOL RING LOG | MAX=200 | NEXT=39
+[2026-12-22 14:56:02] [airplane] rfkill event stream ended; retrying
+[2026-12-22 14:56:02] [volume] PulseAudio subscription ended; reconnecting
+[2026-12-22 14:56:03] [trackpad] Trackpad listener stopped
+[2026-12-22 14:56:03] [airplane] Airplane listener stopped
+[2026-12-22 14:56:03] [volume] Volume listener stopped
+[2026-12-22 14:56:03] [brightness] Brightness listener stopped
+[2026-12-22 19:46:10] [volume] Volume listener started
+[2026-12-22 19:46:10] [airplane] Airplane listener started
+[2026-12-22 19:46:10] [brightness] Brightness listener started (watching /sys/class/backlight/amdgpu_bl1)
+[2026-12-22 19:46:10] [volume] HyprCool root: /home/pinjinx/custom_widgets/HyprCool
+[2026-12-22 19:46:10] [brightness] HyprCool root: /home/pinjinx/custom_widgets/HyprCool
+[2026-12-22 19:46:10] [launch] Started shared daemon (PID 1464)
+[2026-12-22 19:46:10] [trackpad] Detected Hyprland touchpad: elan0001:00-04f3:31ad-mouse
+[2026-12-22 19:46:10] [trackpad] Trackpad listener started
+[2026-12-22 19:46:10] [launch] Launching Waybar (theme=default, mode=full)
+[2026-12-22 19:46:12] [wallpaper] Applying wallpaper: /home/pinjinx/Wallpaper/wall/wp3228148-sunset-art-wallpaper.jpg (sync_only=true)
+[2026-12-22 19:46:14] [brightness] Launching Brightness OSD: /home/pinjinx/custom_widgets/HyprCool/themes/default/components/brightness/main.lua
+[2026-12-22 19:46:18] [brightness] Brightness OSD exited with status 0
+[2026-12-22 19:46:38] [brightness] Launching Brightness OSD: /home/pinjinx/custom_widgets/HyprCool/themes/default/components/brightness/main.lua
+[2026-12-22 19:46:41] [brightness] Brightness OSD exited with status 0
+[2026-12-22 19:46:59] [launch] Daemon dispatch: toggle appdrawer (PID 1464)
+[2026-12-22 19:48:32] [launch] Daemon dispatch: toggle appdrawer (PID 1464)
+[2026-12-22 19:48:34] [launch] Daemon dispatch: toggle appdrawer (PID 1464)
+[2026-12-22 19:48:35] [launch] Daemon dispatch: toggle appdrawer (PID 1464)
+[2026-12-22 19:50:51] [launch] Daemon dispatch: toggle appdrawer (PID 1464)
+[2026-12-22 20:27:06] [launch] Daemon dispatch: toggle drawer (PID 1464)
+[2026-12-22 20:27:07] [launch] Daemon dispatch: toggle drawer (PID 1464)
+[2026-12-22 20:27:12] [launch] Daemon dispatch: toggle drawer (PID 1464)
+[2026-12-22 20:27:18] [launch] Daemon dispatch: toggle drawer (PID 1464)
+[2026-12-22 20:27:19] [launch] Daemon dispatch: toggle drawer (PID 1464)
+[2026-12-22 20:27:19] [launch] Daemon dispatch: toggle settings wifi (PID 1464)
+[2026-12-22 20:27:21] [launch] Daemon dispatch: toggle settings wifi (PID 1464)
+[2026-12-22 20:27:24] [launch] Daemon dispatch: toggle drawer (PID 1464)
+[2026-12-22 20:27:27] [launch] Daemon dispatch: toggle appdrawer (PID 1464)
+[2026-12-22 20:27:31] [launch] Daemon dispatch: toggle settings (PID 1464)
+[2026-12-22 20:27:40] [launch] Daemon dispatch: toggle settings (PID 1464)
+[2026-12-22 20:27:40] [launch] Daemon dispatch: toggle settings (PID 1464)
+[2026-12-22 20:27:42] [launch] Daemon dispatch: toggle drawer (PID 1464)
+>>> ==================== [CURRENT LOG POINTER] ==================== <<<
+[2026-12-21 21:14:04] [theme-palette] Set palette: adaptive-dark
+[2026-12-21 21:14:54] [launch] Daemon dispatch: toggle settings (PID 2198961)
+[2026-12-21 21:17:06] [launch] Daemon dispatch: toggle appdrawer (PID 2198961)
+[2026-12-21 21:18:38] [launch] Daemon dispatch: toggle appdrawer (PID 2198961)
+[2026-12-21 21:19:47] [launch] Daemon dispatch: toggle appdrawer (PID 2198961)
+[2026-12-21 21:22:09] [launch] Starting power (resident=false)
+[2026-12-21 21:22:10] [launch] Toggling power (PID 2474791, resident=false)
+[2026-12-21 21:22:11] [launch] Starting power (resident=false)
+[2026-12-21 21:54:44] [launch] Daemon dispatch: toggle drawer (PID 2198961)
+[2026-12-21 21:54:46] [launch] Daemon dispatch: toggle settings wifi (PID 2198961)
+[2026-12-21 21:54:56] [launch] Starting power (resident=false)
+[2026-12-21 21:56:04] [launch] Starting power (resident=false)
+[2026-12-21 21:56:06] [launch] Starting power (resident=false)
+[2026-12-21 21:56:12] [volume] PulseAudio subscription ended; reconnecting
+[] [volume] WARNING: Unable to read volume state
+[2026-12-21 21:56:12] [volume] WARNING: Unable to read volume state
+[2026-12-21 21:56:12] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:12] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:12] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:12] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:12] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[] [airplane] rfkill event stream ended; retrying
+[2026-12-21 21:56:12] [volume] PulseAudio subscription ended; reconnecting
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [trackpad] Launching Trackpad OSD (enabled): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/trackpad/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:13] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:14] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 21:56:14] [airplane] Launching Airplane OSD (off): /home/pinjinx/custom_widgets/HyprCool/themes/default/components/airplane/main.lua
+[2026-12-21 22:27:30] [airplane] Airplane listener started
+[2026-12-21 22:27:30] [volume] Volume listener started
+[2026-12-21 22:27:30] [brightness] Brightness listener started (watching /sys/class/backlight/amdgpu_bl1)
+[2026-12-21 22:27:30] [volume] HyprCool root: /home/pinjinx/custom_widgets/HyprCool
+[2026-12-21 22:27:30] [brightness] HyprCool root: /home/pinjinx/custom_widgets/HyprCool
+[2026-12-21 22:27:31] [launch] Started shared daemon (PID 1475)
+[2026-12-21 22:27:31] [trackpad] Detected Hyprland touchpad: elan0001:00-04f3:31ad-mouse
+[2026-12-21 22:27:31] [trackpad] Trackpad listener started
+[2026-12-21 22:27:31] [launch] Launching Waybar (theme=default, mode=full)
+[2026-12-21 22:27:32] [wallpaper] Applying wallpaper: /home/pinjinx/Wallpaper/wall/wp3228148-sunset-art-wallpaper.jpg (sync_only=true)
+[2026-12-21 22:28:45] [volume] Launching OSD: /home/pinjinx/custom_widgets/HyprCool/themes/default/components/volume/main.lua
+[2026-12-21 22:28:51] [volume] OSD exited with status 0
+[2026-12-21 22:29:27] [launch] Starting calendar (resident=false)
+[2026-12-21 22:29:34] [launch] Daemon dispatch: toggle appdrawer (PID 1475)
+[2026-12-21 22:29:38] [launch] Daemon dispatch: toggle drawer (PID 1475)
+[2026-12-21 22:29:40] [launch] Daemon dispatch: toggle settings wifi (PID 1475)
+[2026-12-21 22:38:46] [launch] Daemon dispatch: toggle settings (PID 1475)
+[2026-12-22 12:38:30] [volume] Volume listener started
+[2026-12-22 12:38:30] [airplane] Airplane listener started
+[2026-12-22 12:38:30] [brightness] Brightness listener started (watching /sys/class/backlight/amdgpu_bl1)
+[2026-12-22 12:38:30] [volume] HyprCool root: /home/pinjinx/custom_widgets/HyprCool
+[2026-12-22 12:38:30] [brightness] HyprCool root: /home/pinjinx/custom_widgets/HyprCool
+[2026-12-22 12:38:30] [launch] Started shared daemon (PID 1511)
+[2026-12-22 12:38:30] [trackpad] Detected Hyprland touchpad: elan0001:00-04f3:31ad-mouse
+[2026-12-22 12:38:30] [trackpad] Trackpad listener started
+[2026-12-22 12:38:30] [launch] Launching Waybar (theme=default, mode=full)
+[2026-12-22 12:38:32] [wallpaper] Applying wallpaper: /home/pinjinx/Wallpaper/wall/wp3228148-sunset-art-wallpaper.jpg (sync_only=true)
+[2026-12-22 12:39:30] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 12:47:06] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 12:47:08] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 12:47:09] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 13:05:22] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 13:14:13] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 13:14:15] [launch] Daemon dispatch: toggle settings (PID 1511)
+[2026-12-22 13:14:27] [launch] Daemon dispatch: toggle settings (PID 1511)
+[2026-12-22 13:15:20] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 13:15:26] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 13:15:32] [launch] Daemon dispatch: toggle appdrawer (PID 1511)
+[2026-12-22 13:17:53] [launch] Daemon dispatch: toggle drawer (PID 1511)
+[2026-12-22 13:17:58] [launch] Daemon dispatch: toggle settings wifi (PID 1511)
+[2026-12-22 13:19:36] [launch] Starting power (resident=false)
+[2026-12-22 13:19:37] [launch] Toggling power (PID 62364, resident=false)
+[2026-12-22 13:19:38] [launch] Starting power (resident=false)
+[2026-12-22 13:19:40] [airplane] Airplane listener stopped
+[2026-12-22 13:19:40] [volume] Volume listener stopped
+[2026-12-22 13:19:40] [trackpad] Trackpad listener stopped
+[2026-12-22 13:19:40] [brightness] Brightness listener stopped
+[2026-12-22 13:19:40] [airplane] rfkill event stream ended; retrying
+[2026-12-22 13:19:40] [volume] PulseAudio subscription ended; reconnecting
+[2026-12-22 13:19:41] [trackpad] Trackpad listener stopped
+[2026-12-22 13:19:41] [airplane] Airplane listener stopped
+[2026-12-22 13:19:41] [volume] Volume listener stopped
+[2026-12-22 13:19:41] [brightness] Brightness listener stopped
+[2026-12-22 13:34:49] [volume] Volume listener started
+[2026-12-22 13:34:49] [airplane] Airplane listener started
+[2026-12-22 13:34:49] [brightness] Brightness listener started (watching /sys/class/backlight/amdgpu_bl1)
+[2026-12-22 13:34:49] [volume] HyprCool root: /home/pinjinx/custom_widgets/HyprCool
+[2026-12-22 13:34:49] [brightness] HyprCool root: /home/pinjinx/custom_widgets/HyprCool
+[2026-12-22 13:34:50] [launch] Started shared daemon (PID 1506)
+[2026-12-22 13:34:50] [trackpad] Detected Hyprland touchpad: elan0001:00-04f3:31ad-mouse
+[2026-12-22 13:34:50] [trackpad] Trackpad listener started
+[2026-12-22 13:34:50] [launch] Launching Waybar (theme=default, mode=full)
+[2026-12-22 13:34:51] [wallpaper] Applying wallpaper: /home/pinjinx/Wallpaper/wall/wp3228148-sunset-art-wallpaper.jpg (sync_only=true)
+[2026-12-22 13:35:05] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 13:35:40] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 13:35:44] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 13:53:32] [brightness] Launching Brightness OSD: /home/pinjinx/custom_widgets/HyprCool/themes/default/components/brightness/main.lua
+[2026-12-22 13:53:34] [brightness] Brightness OSD exited with status 0
+[2026-12-22 13:53:36] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 13:53:50] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 13:54:01] [launch] Daemon dispatch: toggle settings wifi (PID 1506)
+[2026-12-22 14:01:09] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 14:10:27] [launch] Daemon dispatch: toggle settings (PID 1506)
+[2026-12-22 14:10:33] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 14:10:34] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 14:10:37] [launch] Daemon dispatch: toggle settings (PID 1506)
+[2026-12-22 14:10:43] [launch] Starting wallpaper (resident=false)
+[2026-12-22 14:10:50] [launch] Starting keybinds (resident=false)
+[2026-12-22 14:10:55] [launch] Starting keybinds (resident=false)
+[2026-12-22 14:11:02] [volume] Launching OSD: /home/pinjinx/custom_widgets/HyprCool/themes/default/components/volume/main.lua
+[2026-12-22 14:11:05] [volume] OSD exited with status 0
+[2026-12-22 14:11:06] [brightness] Launching Brightness OSD: /home/pinjinx/custom_widgets/HyprCool/themes/default/components/brightness/main.lua
+[2026-12-22 14:11:09] [brightness] Brightness OSD exited with status 0
+[2026-12-22 14:11:17] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 14:14:52] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 14:16:59] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 14:17:08] [launch] Daemon dispatch: toggle settings (PID 1506)
+[2026-12-22 14:17:21] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 14:17:30] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 14:34:17] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 14:34:19] [launch] Starting keybinds (resident=false)
+[2026-12-22 14:34:19] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 14:41:47] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 14:42:40] [launch] Daemon dispatch: toggle drawer (PID 1506)
+[2026-12-22 14:43:15] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 14:43:16] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 14:43:17] [launch] Daemon dispatch: toggle appdrawer (PID 1506)
+[2026-12-22 14:43:27] [launch] Starting power (resident=false)
+[2026-12-22 14:44:40] [volume] Launching OSD: /home/pinjinx/custom_widgets/HyprCool/themes/default/components/volume/main.lua
+[2026-12-22 14:44:44] [volume] OSD exited with status 0
+[2026-12-22 14:55:55] [launch] Starting power (resident=false)
+[2026-12-22 14:55:55] [launch] Toggling power (PID 120793, resident=false)
+[2026-12-22 14:55:57] [launch] Starting power (resident=false)
+[2026-12-22 14:55:57] [launch] Toggling power (PID 120895, resident=false)
+[2026-12-22 14:55:59] [launch] Starting power (resident=false)
+[2026-12-22 14:56:00] [launch] Starting power (resident=false)
+[2026-12-22 14:56:02] [airplane] Airplane listener stopped
+[2026-12-22 14:56:02] [trackpad] Trackpad listener stopped
+[2026-12-22 14:56:02] [volume] Volume listener stopped
+[2026-12-22 14:56:02] [brightness] Brightness listener stopped

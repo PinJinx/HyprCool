@@ -1,0 +1,9 @@
+{
+  "use_system_hyprlock": false,
+  "preload": {
+    "appdrawer": true,
+    "drawer": true,
+    "settings": true,
+    "wallpaper": false
+  }
+}

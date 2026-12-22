@@ -1,0 +1,366 @@
+/* ==========================================
+   HYPRCOOL - MATERIAL 3 EXPRESSIVE CALENDAR
+   Inherits @m3_* tokens from themes/default/colors.css
+   ========================================== */
+
+window.cal-window {
+    background: transparent;
+}
+
+.cal-card {
+    background-color: alpha(@m3_surface_card, 0.96);
+    border: 1px solid alpha(@m3_primary, 0.18);
+    border-radius: 28px;
+    padding: 18px;
+    color: @m3_on_surface;
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.60);
+}
+
+/* Top App Bar */
+.cal-month-title {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 20px;
+    font-weight: bold;
+    color: @m3_on_surface;
+}
+
+.cal-year-sub {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    color: alpha(@m3_on_surface, 0.64);
+}
+
+button.cal-icon-btn {
+    background-image: none;
+    background-color: transparent;
+    color: @m3_on_surface;
+    border: none;
+    border-radius: 999px;
+    min-width: 36px;
+    min-height: 36px;
+    padding: 0;
+    box-shadow: none;
+    text-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 16px;
+    transition: background-color 140ms ease;
+}
+
+button.cal-icon-btn:hover {
+    background-color: alpha(@m3_on_surface, 0.10);
+}
+
+button.cal-icon-btn.tonal {
+    background-color: @m3_surface_mid;
+}
+
+button.cal-icon-btn.tonal:hover {
+    background-color: @m3_surface_high;
+    color: @m3_primary;
+}
+
+button.cal-icon-btn:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+/* Search Bar */
+.cal-search {
+    background-image: none;
+    background-color: @m3_surface_mid;
+    color: @m3_on_surface;
+    border: 1px solid alpha(@m3_primary, 0.25);
+    border-radius: 999px;
+    padding: 6px 14px;
+    box-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+}
+
+.cal-search:focus-within {
+    border-color: @m3_primary;
+}
+
+/* Calendar Grid Container */
+.cal-grid-card {
+    background-color: @m3_surface_low;
+    border: 1px solid alpha(@m3_on_surface, 0.06);
+    border-radius: 24px;
+    padding: 14px;
+}
+
+.cal-grid-header {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: bold;
+    color: @m3_on_surface;
+}
+
+.cal-weekday {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    font-weight: bold;
+    color: alpha(@m3_on_surface, 0.58);
+    padding: 4px 0;
+}
+
+button.cal-day {
+    background-image: none;
+    background-color: transparent;
+    color: @m3_on_surface;
+    border: 1.5px solid transparent;
+    border-radius: 999px;
+    min-width: 36px;
+    min-height: 36px;
+    padding: 2px;
+    box-shadow: none;
+    text-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+button.cal-day:hover {
+    background-color: @m3_surface_mid;
+}
+
+button.cal-day.day-muted {
+    color: alpha(@m3_on_surface, 0.28);
+}
+
+button.cal-day.day-today {
+    border-color: @m3_primary;
+    color: @m3_primary;
+    font-weight: bold;
+}
+
+button.cal-day.day-selected {
+    background-color: @m3_primary;
+    color: @m3_on_primary;
+    border-color: @m3_primary;
+    font-weight: bold;
+}
+
+button.cal-day.day-selected:hover {
+    background-color: @m3_primary_bright;
+}
+
+button.cal-day:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.day-num {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+}
+
+.day-dot {
+    font-size: 6px;
+    color: @m3_primary;
+    margin-top: -4px;
+}
+
+.day-selected .day-dot {
+    color: @m3_on_primary;
+}
+
+/* Events Section */
+.section-title {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    font-weight: bold;
+    color: @m3_primary;
+}
+
+.section-count {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    color: alpha(@m3_on_surface, 0.58);
+}
+
+scrollbar {
+    background: transparent;
+}
+
+scrollbar slider {
+    background-color: alpha(@m3_on_surface, 0.16);
+    border-radius: 999px;
+    min-width: 4px;
+    margin: 2px;
+}
+
+scrollbar slider:hover {
+    background-color: alpha(@m3_primary, 0.45);
+}
+
+.event-row {
+    background-color: @m3_surface_low;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 10px 12px;
+}
+
+.event-row.group-single {
+    border-radius: 18px;
+}
+
+.event-row.group-first {
+    border-radius: 18px 18px 6px 6px;
+}
+
+.event-row.group-mid {
+    border-radius: 6px;
+}
+
+.event-row.group-last {
+    border-radius: 6px 6px 18px 18px;
+}
+
+.event-row.event-highlight {
+    background-color: @m3_primary_container;
+    border-color: alpha(@m3_primary, 0.45);
+}
+
+.event-icon-circle {
+    background-color: @m3_surface_mid;
+    color: @m3_primary;
+    border-radius: 999px;
+    min-width: 36px;
+    min-height: 36px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 15px;
+}
+
+.event-highlight .event-icon-circle {
+    background-color: @m3_primary;
+    color: @m3_on_primary;
+}
+
+.event-title {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: bold;
+    color: @m3_on_surface;
+}
+
+.event-meta {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    color: alpha(@m3_on_surface, 0.66);
+}
+
+button.event-del-btn {
+    background-image: none;
+    background-color: transparent;
+    color: alpha(@m3_on_surface, 0.45);
+    border: none;
+    border-radius: 999px;
+    min-width: 28px;
+    min-height: 28px;
+    padding: 0;
+    box-shadow: none;
+    text-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+}
+
+button.event-del-btn:hover {
+    background-color: alpha(@m3_error, 0.20);
+    color: @m3_error;
+}
+
+button.fab-btn {
+    background-image: none;
+    background-color: @m3_primary;
+    color: @m3_on_primary;
+    border: none;
+    border-radius: 16px;
+    padding: 10px 16px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+    text-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    font-weight: bold;
+}
+
+button.fab-btn:hover {
+    background-color: @m3_primary_bright;
+}
+
+button.fab-btn:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+/* Add Event Form */
+.sub-card {
+    background-color: @m3_surface_low;
+    border: 1px solid alpha(@m3_on_surface, 0.08);
+    border-radius: 20px;
+    padding: 14px 16px;
+}
+
+.form-title {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: bold;
+    color: @m3_primary;
+}
+
+.form-entry {
+    background-image: none;
+    background-color: @m3_surface_mid;
+    color: @m3_on_surface;
+    border: 1px solid alpha(@m3_primary, 0.28);
+    border-radius: 12px;
+    padding: 7px 10px;
+    box-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+}
+
+.form-entry:focus-within {
+    border-color: @m3_primary;
+}
+
+button.pill-primary {
+    background-image: none;
+    background-color: @m3_primary;
+    color: @m3_on_primary;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 16px;
+    box-shadow: none;
+    text-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    font-weight: bold;
+}
+
+button.pill-primary:hover {
+    background-color: @m3_primary_bright;
+}
+
+button.pill-tonal {
+    background-image: none;
+    background-color: @m3_surface_mid;
+    color: @m3_on_surface;
+    border: none;
+    border-radius: 999px;
+    padding: 8px 14px;
+    box-shadow: none;
+    text-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+}
+
+button.pill-tonal:hover {
+    background-color: @m3_surface_high;
+}
+
+.empty-label {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    color: alpha(@m3_on_surface, 0.55);
+}

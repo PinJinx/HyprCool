@@ -1,0 +1,19 @@
+/* Auto-generated Material 3 palette tokens (synced from ~/.cache/wal/colors.json) */
+@define-color m3_surface #191112;
+@define-color m3_surface_low #241c1d;
+@define-color m3_surface_mid #2e2526;
+@define-color m3_surface_high #372e2f;
+@define-color m3_primary #ffb2be;
+@define-color m3_on_primary #191112;
+@define-color m3_primary_container #50383b;
+@define-color m3_on_primary_container #ffcdd5;
+@define-color m3_secondary #fac1ca;
+@define-color m3_secondary_container #463437;
+@define-color m3_on_surface #f0dee0;
+@define-color m3_on_surface_variant #ab9c9e;
+@define-color m3_outline_variant #554a4b;
+@define-color m3_error #f2b8b5;
+@define-color m3_on_error #191112;
+@define-color m3_error_container #513c3c;
+@define-color m3_success #a6e3a1;
+@define-color m3_success_container #383f31;

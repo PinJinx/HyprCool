@@ -1,0 +1,18 @@
+{
+  "airplane": {
+    "enabled": true,
+    "script": "themes/default/components/airplane/main.lua"
+  },
+  "brightness": {
+    "enabled": true,
+    "script": "themes/default/components/brightness/main.lua"
+  },
+  "trackpad": {
+    "enabled": true,
+    "script": "themes/default/components/trackpad/main.lua"
+  },
+  "volume": {
+    "enabled": true,
+    "script": "themes/default/components/volume/main.lua"
+  }
+}

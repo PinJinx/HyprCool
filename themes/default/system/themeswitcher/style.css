@@ -1,0 +1,169 @@
+/* ==========================================
+   HYPRCOOL - MATERIAL 3 EXPRESSIVE THEME SWITCHER
+   Inherits @m3_* tokens from themes/default/colors.css
+   ========================================== */
+
+window.ts-window {
+    background: transparent;
+}
+
+.ts-card {
+    background-color: alpha(@m3_surface_card, 0.96);
+    border: 1px solid alpha(@m3_primary, 0.22);
+    border-radius: 26px;
+    padding: 20px;
+    color: @m3_on_surface;
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.65);
+}
+
+/* Header */
+.ts-header {
+    padding: 2px 2px 6px 2px;
+}
+
+.ts-emblem {
+    min-width: 40px;
+    min-height: 40px;
+    border-radius: 999px;
+    background-color: @m3_primary_container;
+    color: @m3_primary;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 18px;
+}
+
+.ts-title {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 17px;
+    font-weight: 800;
+    color: @m3_on_surface;
+}
+
+.ts-subtitle {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11.5px;
+    color: @m3_on_surface_variant;
+}
+
+button.ts-close-btn {
+    background-image: none;
+    background-color: @m3_surface_low;
+    color: @m3_on_surface_variant;
+    border: 1px solid alpha(@m3_on_surface, 0.08);
+    border-radius: 999px;
+    min-width: 32px;
+    min-height: 32px;
+    padding: 0;
+    box-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    transition: background-color 140ms ease, color 140ms ease;
+}
+
+button.ts-close-btn:hover {
+    background-color: alpha(@m3_error, 0.16);
+    color: @m3_error;
+}
+
+/* Theme List */
+.ts-scroll {
+    background: transparent;
+}
+
+button.ts-theme-card {
+    background-image: none;
+    background-color: @m3_surface_low;
+    border: 1px solid alpha(@m3_on_surface, 0.07);
+    border-radius: 20px;
+    padding: 12px 14px;
+    box-shadow: none;
+    transition: background-color 160ms cubic-bezier(0.2, 0.0, 0.0, 1.0),
+                border-color 160ms cubic-bezier(0.2, 0.0, 0.0, 1.0);
+}
+
+button.ts-theme-card:hover {
+    background-color: @m3_surface_mid;
+    border-color: alpha(@m3_primary, 0.28);
+}
+
+button.ts-theme-card.ts-theme-selected {
+    background-color: @m3_primary_container;
+    border-color: alpha(@m3_primary, 0.45);
+}
+
+button.ts-theme-card.ts-theme-selected:hover {
+    background-color: @m3_primary_container_hover;
+}
+
+.ts-badge {
+    min-width: 38px;
+    min-height: 38px;
+    border-radius: 999px;
+    background-color: @m3_surface_high;
+    color: @m3_on_surface_variant;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 16px;
+    transition: background-color 160ms ease, color 160ms ease;
+}
+
+button.ts-theme-card.ts-theme-selected .ts-badge {
+    background-color: @m3_primary;
+    color: @m3_on_primary;
+}
+
+.ts-theme-name {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13.5px;
+    font-weight: 700;
+    color: @m3_on_surface;
+}
+
+.ts-theme-desc {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    color: @m3_on_surface_variant;
+}
+
+.ts-pill {
+    background-color: @m3_surface_high;
+    color: @m3_on_surface_variant;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+}
+
+button.ts-theme-card.ts-theme-selected .ts-pill {
+    background-color: alpha(@m3_primary, 0.20);
+    color: @m3_primary;
+}
+
+/* Footer */
+.ts-footer {
+    padding-top: 4px;
+}
+
+.ts-status {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11.5px;
+    color: @m3_on_surface_variant;
+}
+
+button.ts-apply-btn {
+    background-image: none;
+    background-color: @m3_primary;
+    color: @m3_on_primary;
+    border: none;
+    border-radius: 999px;
+    padding: 10px 20px;
+    box-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12.5px;
+    font-weight: 700;
+    transition: background-color 150ms ease;
+}
+
+button.ts-apply-btn:hover {
+    background-color: @m3_primary_bright;
+}

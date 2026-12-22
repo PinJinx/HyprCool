@@ -1,0 +1,164 @@
+
+
+/* ==========================================
+   HYPERCOOL — CYBERPUNK HUD
+   ========================================== */
+
+window.volume-window {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+/* ==========================================
+   MAIN HUD
+   ========================================== */
+
+.volume-pill {
+    background-color: transparent;
+    border: none;
+    padding: 13px 15px;
+    box-shadow: none;
+}
+
+/* ==========================================
+   SEGMENT CONTAINER
+   ========================================== */
+
+.segment-container {
+    background: transparent;
+    padding: 2px 0;
+}
+
+/* ==========================================
+   INDIVIDUAL SEGMENTS
+   ========================================== */
+
+.segment {
+    min-width: 11px;
+    min-height: 43px;
+
+    background-color: rgba(255, 20, 65, 0.025);
+
+    border: 1px solid rgba(255, 25, 75, 0.75);
+    border-radius: 2px;
+
+    box-shadow:
+        inset 0 0 3px rgba(255, 20, 65, 0.12);
+}
+
+/* Illuminated segment */
+
+.segment.segment-active {
+    background-color: #ff174f;
+
+    border: 1px solid #ff456e;
+
+    box-shadow:
+        0 0 3px rgba(255, 23, 79, 0.95),
+        0 0 7px rgba(255, 23, 79, 0.65),
+        inset 0 0 4px rgba(255, 255, 255, 0.12);
+}
+
+/* ==========================================
+   VOLUME NUMBER
+   ========================================== */
+
+.volume-number {
+    color: #ff174f;
+
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 23px;
+    font-weight: 500;
+
+    margin-top: 2px;
+
+    text-shadow:
+        0 0 5px rgba(255, 23, 79, 0.8),
+        0 0 12px rgba(255, 23, 79, 0.35);
+}
+
+/* ==========================================
+   CORNER BRACKETS
+   ========================================== */
+
+.corner {
+    min-width: 15px;
+    min-height: 25px;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.corner-tl {
+    border-top: 2px solid #ff174f;
+    border-left: 2px solid #ff174f;
+
+    box-shadow:
+        -2px -2px 5px rgba(255, 23, 79, 0.3);
+}
+
+.corner-tr {
+    border-top: 2px solid #ff174f;
+    border-right: 2px solid #ff174f;
+
+    box-shadow:
+        2px -2px 5px rgba(255, 23, 79, 0.3);
+}
+
+.corner-bl {
+    border-bottom: 2px solid #ff174f;
+    border-left: 2px solid #ff174f;
+
+    box-shadow:
+        -2px 2px 5px rgba(255, 23, 79, 0.3);
+}
+
+.corner-br {
+    border-bottom: 2px solid #ff174f;
+    border-right: 2px solid #ff174f;
+
+    box-shadow:
+        2px 2px 5px rgba(255, 23, 79, 0.3);
+}
+
+/* ==========================================
+   INVISIBLE INTERACTIVE SLIDER
+   ========================================== */
+
+scale.volume-input {
+    opacity: 0;
+    min-height: 49px;
+    min-width: 0;
+    padding: 0;
+}
+
+scale.volume-input trough {
+    background: transparent;
+    border: none;
+    min-height: 49px;
+}
+
+scale.volume-input highlight {
+    background: transparent;
+    border: none;
+}
+
+scale.volume-input slider {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+
+    min-width: 20px;
+    min-height: 49px;
+}
+
+/* ==========================================
+   REMOVE FOCUS DECORATIONS
+   ========================================== */
+
+scale.volume-input:focus {
+    outline: none;
+    box-shadow: none;
+}

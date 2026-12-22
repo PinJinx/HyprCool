@@ -1,0 +1,61 @@
+/* ==========================================
+   HYPERCOOL — CYBERPUNK BRIGHTNESS SUN HUD
+   ========================================== */
+
+window.brightness-window {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.brightness-pill {
+    background-color: transparent;
+    border: none;
+    padding: 12px 14px;
+    box-shadow: none;
+}
+
+/* ==========================================
+   CORNER BRACKETS
+   ========================================== */
+
+.corner {
+    min-width: 15px;
+    min-height: 25px;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+}
+
+.corner-tl {
+    border-top: 2px solid #05d9e8;
+    border-left: 2px solid #05d9e8;
+
+    box-shadow:
+        -2px -2px 6px rgba(5, 217, 232, 0.35);
+}
+
+.corner-tr {
+    border-top: 2px solid #05d9e8;
+    border-right: 2px solid #05d9e8;
+
+    box-shadow:
+        2px -2px 6px rgba(5, 217, 232, 0.35);
+}
+
+.corner-bl {
+    border-bottom: 2px solid #05d9e8;
+    border-left: 2px solid #05d9e8;
+
+    box-shadow:
+        -2px 2px 6px rgba(5, 217, 232, 0.35);
+}
+
+.corner-br {
+    border-bottom: 2px solid #05d9e8;
+    border-right: 2px solid #05d9e8;
+
+    box-shadow:
+        2px 2px 6px rgba(5, 217, 232, 0.35);
+}

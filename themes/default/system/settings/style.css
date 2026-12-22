@@ -1,0 +1,589 @@
+/* ==========================================
+   HYPRCOOL - GNOME-STYLE SETTINGS
+   Inherits @m3_* tokens from themes/default/colors.css
+   ========================================== */
+
+window.settings-window {
+    background: transparent;
+}
+
+.settings-card {
+    background-color: alpha(@m3_surface_card, 0.97);
+    border: 1px solid alpha(@m3_primary, 0.18);
+    border-radius: 24px;
+    color: @m3_on_surface;
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.65);
+}
+
+/* ==========================================
+   LEFT SIDEBAR (GNOME Navigation Pane)
+   ========================================== */
+
+.settings-sidebar {
+    background-color: @m3_surface_low;
+    border-right: 1px solid alpha(@m3_outline_variant, 0.45);
+    border-top-left-radius: 24px;
+    border-bottom-left-radius: 24px;
+    padding: 16px 12px;
+}
+
+.sidebar-header-title {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 16px;
+    font-weight: bold;
+    color: @m3_on_surface;
+    padding: 4px 8px;
+}
+
+.sidebar-search {
+    background-color: @m3_surface_mid;
+    color: @m3_on_surface;
+    border: 1px solid alpha(@m3_outline_variant, 0.5);
+    border-radius: 12px;
+    padding: 6px 10px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    min-height: 32px;
+}
+
+.sidebar-search:focus {
+    border-color: @m3_primary;
+    outline: none;
+}
+
+button.sidebar-row {
+    background-image: none;
+    background-color: transparent;
+    color: alpha(@m3_on_surface, 0.85);
+    border: none;
+    border-radius: 12px;
+    padding: 9px 12px;
+    box-shadow: none;
+    text-shadow: none;
+    transition: background-color 120ms ease, color 120ms ease;
+}
+
+button.sidebar-row:hover {
+    background-color: alpha(@m3_on_surface, 0.07);
+    color: @m3_on_surface;
+}
+
+button.sidebar-row.active {
+    background-color: @m3_primary_container;
+    color: @m3_on_primary_container;
+}
+
+button.sidebar-row.active:hover {
+    background-color: @m3_primary_container_hover;
+}
+
+button.sidebar-row:focus-visible {
+    outline: 2px solid @m3_primary;
+    outline-offset: -2px;
+}
+
+.sidebar-icon {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 16px;
+    min-width: 22px;
+}
+
+.sidebar-label {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sidebar-sep {
+    background-color: alpha(@m3_outline_variant, 0.4);
+    min-height: 1px;
+    margin: 6px 8px;
+}
+
+/* ==========================================
+   RIGHT CONTENT PANE
+   ========================================== */
+
+.settings-content-pane {
+    padding: 18px 22px;
+}
+
+.content-header-title {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 20px;
+    font-weight: bold;
+    color: @m3_on_surface;
+}
+
+.content-header-sub {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    color: @m3_on_surface_variant;
+}
+
+button.app-icon-btn {
+    background-image: none;
+    background-color: transparent;
+    color: @m3_on_surface;
+    border: none;
+    border-radius: 999px;
+    min-width: 34px;
+    min-height: 34px;
+    padding: 0;
+    box-shadow: none;
+    text-shadow: none;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 16px;
+    transition: background-color 140ms ease;
+}
+
+button.app-icon-btn:hover {
+    background-color: alpha(@m3_on_surface, 0.10);
+}
+
+button.app-icon-btn.tonal {
+    background-color: @m3_surface_mid;
+}
+
+button.app-icon-btn.tonal:hover {
+    background-color: @m3_surface_high;
+    color: @m3_primary;
+}
+
+button.app-icon-btn:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+/* ==========================================
+   GNOME PREFERENCE GROUPS & ROWS
+   ========================================== */
+
+.section-heading {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    font-weight: bold;
+    color: @m3_primary;
+    margin-top: 6px;
+    margin-bottom: 2px;
+}
+
+.pref-group {
+    background-color: @m3_surface_low;
+    border: 1px solid alpha(@m3_outline_variant, 0.45);
+    border-radius: 16px;
+    padding: 4px 0;
+}
+
+.pref-row {
+    padding: 11px 16px;
+    border-bottom: 1px solid alpha(@m3_outline_variant, 0.25);
+}
+
+.pref-row-last {
+    padding: 11px 16px;
+    border-bottom: none;
+}
+
+.pref-title {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 600;
+    color: @m3_on_surface;
+}
+
+.pref-sub {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    color: @m3_on_surface_variant;
+}
+
+.pref-icon {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 17px;
+    color: @m3_primary;
+    min-width: 24px;
+}
+
+/* ==========================================
+   MASTER PILL & M3 SWITCH
+   ========================================== */
+
+button.master-pill {
+    background-image: none;
+    background-color: @m3_surface_low;
+    color: @m3_on_surface;
+    border: 1px solid alpha(@m3_outline_variant, 0.45);
+    border-radius: 16px;
+    padding: 12px 16px;
+    box-shadow: none;
+    text-shadow: none;
+    transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+button.master-pill:hover {
+    background-color: @m3_surface_mid;
+}
+
+button.master-pill.master-on {
+    background-color: @m3_primary_container;
+    border-color: alpha(@m3_primary, 0.35);
+}
+
+button.master-pill.master-on:hover {
+    background-color: @m3_primary_container_hover;
+}
+
+button.master-pill:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.master-circle {
+    background-color: @m3_surface_high;
+    color: alpha(@m3_on_surface, 0.72);
+    border-radius: 999px;
+    min-width: 36px;
+    min-height: 36px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 16px;
+}
+
+.master-on .master-circle {
+    background-color: @m3_primary;
+    color: @m3_on_primary;
+}
+
+/* M3 Compact Switch */
+button.inline-switch-btn {
+    background-image: none;
+    background-color: transparent;
+    border: none;
+    padding: 2px;
+    border-radius: 999px;
+    box-shadow: none;
+    min-width: 48px;
+    min-height: 26px;
+}
+
+button.inline-switch-btn:focus-visible {
+    outline: 2px solid @m3_primary;
+    outline-offset: 2px;
+}
+
+.m3-switch-track {
+    background-color: @m3_surface_mid;
+    border: 1.5px solid alpha(@m3_on_surface, 0.35);
+    border-radius: 999px;
+    min-width: 48px;
+    min-height: 26px;
+    padding: 2px;
+    transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.switch-on .m3-switch-track,
+.master-on .m3-switch-track {
+    background-color: @m3_primary;
+    border-color: @m3_primary;
+}
+
+.m3-switch-thumb {
+    background-color: alpha(@m3_on_surface, 0.72);
+    color: @m3_surface_card;
+    border-radius: 999px;
+    min-width: 20px;
+    min-height: 20px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    font-weight: bold;
+    transition: margin 160ms cubic-bezier(0.2, 0.8, 0.2, 1), background-color 160ms ease;
+}
+
+.switch-on .m3-switch-thumb,
+.master-on .m3-switch-thumb {
+    background-color: @m3_on_primary;
+    color: @m3_primary;
+}
+
+/* ==========================================
+   BUTTONS & PILLS
+   ========================================== */
+
+button.pill-btn {
+    background-image: none;
+    background-color: @m3_surface_mid;
+    color: @m3_on_surface;
+    border: 1px solid alpha(@m3_outline_variant, 0.5);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: none;
+    text-shadow: none;
+    transition: background-color 130ms ease;
+}
+
+button.pill-btn:hover {
+    background-color: @m3_surface_high;
+}
+
+button.pill-btn.primary {
+    background-color: @m3_primary;
+    color: @m3_on_primary;
+    border-color: @m3_primary;
+}
+
+button.pill-btn.primary:hover {
+    background-color: @m3_primary_bright;
+}
+
+button.pill-btn.tonal {
+    background-color: @m3_primary_container;
+    color: @m3_on_primary_container;
+    border-color: alpha(@m3_primary, 0.3);
+}
+
+button.pill-btn.tonal:hover {
+    background-color: @m3_primary_container_hover;
+}
+
+button.pill-btn.danger {
+    background-color: @m3_error_container;
+    color: @m3_error;
+    border-color: alpha(@m3_error, 0.35);
+}
+
+button.pill-btn:focus-visible,
+button.choice-card:focus-visible,
+button.master-pill:focus-visible,
+button.app-icon-btn:focus-visible {
+    outline: 2px solid @m3_primary;
+    outline-offset: 2px;
+}
+
+/* ==========================================
+   CHOICE CARDS (Palette, Theme, Power Profile)
+   ========================================== */
+
+button.choice-card {
+    background-image: none;
+    background-color: @m3_surface_low;
+    color: @m3_on_surface;
+    border: 1px solid alpha(@m3_outline_variant, 0.5);
+    border-radius: 14px;
+    padding: 12px 14px;
+    box-shadow: none;
+    text-shadow: none;
+    transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+button.choice-card:hover {
+    background-color: @m3_surface_mid;
+}
+
+button.choice-card.selected {
+    background-color: @m3_primary_container;
+    border-color: @m3_primary;
+    color: @m3_on_primary_container;
+}
+
+button.choice-card:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+/* ==========================================
+   HERO CARD (Connected Wi-Fi / Active Status)
+   ========================================== */
+
+.hero-card {
+    background-color: @m3_surface_low;
+    border: 1px solid alpha(@m3_primary, 0.45);
+    border-radius: 16px;
+    padding: 12px 16px;
+}
+
+.hero-icon-circle {
+    background-color: @m3_primary_container;
+    color: @m3_primary;
+    border-radius: 999px;
+    min-width: 40px;
+    min-height: 40px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 18px;
+}
+
+.badge-pill {
+    background-color: @m3_surface_high;
+    color: @m3_on_surface_variant;
+    border-radius: 999px;
+    padding: 2px 8px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.badge-pill.connected {
+    background-color: @m3_success_container;
+    color: @m3_success;
+}
+
+/* ==========================================
+   SLIDERS & ENTRIES
+   ========================================== */
+
+scale trough {
+    background-color: @m3_surface_high;
+    border-radius: 999px;
+    min-height: 6px;
+}
+
+scale highlight {
+    background-color: @m3_primary;
+    border-radius: 999px;
+}
+
+scale slider {
+    background-color: @m3_primary;
+    border: 2px solid @m3_on_primary;
+    border-radius: 999px;
+    min-width: 16px;
+    min-height: 16px;
+    margin: -5px 0;
+}
+
+entry.settings-entry {
+    background-color: @m3_surface_mid;
+    color: @m3_on_surface;
+    border: 1px solid alpha(@m3_outline_variant, 0.55);
+    border-radius: 10px;
+    padding: 6px 10px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+}
+
+entry.settings-entry:focus {
+    border-color: @m3_primary;
+    outline: none;
+}
+
+.keycap-pill {
+    background-color: @m3_surface_high;
+    color: @m3_primary;
+    border: 1px solid alpha(@m3_primary, 0.3);
+    border-radius: 8px;
+    padding: 3px 8px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.status-banner {
+    background-color: @m3_surface_mid;
+    color: @m3_on_surface;
+    border-radius: 10px;
+    padding: 6px 12px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+}
+
+.status-banner.error {
+    background-color: @m3_error_container;
+    color: @m3_error;
+}
+
+/* Wi-Fi Selection, Key-Value Details & QR */
+button.wifi-row-btn {
+    background-image: none;
+    background-color: transparent;
+    color: @m3_on_surface;
+    border: none;
+    border-bottom: 1px solid alpha(@m3_outline_variant, 0.22);
+    border-radius: 10px;
+    padding: 10px 14px;
+    box-shadow: none;
+    text-shadow: none;
+    transition: background-color 120ms ease;
+}
+
+button.wifi-row-btn:hover {
+    background-color: alpha(@m3_on_surface, 0.06);
+}
+
+button.wifi-row-btn.selected {
+    background-color: @m3_selected_bg;
+}
+
+button.wifi-row-btn:focus-visible {
+    outline: 2px solid @m3_primary;
+    outline-offset: -2px;
+}
+
+.wifi-row-last {
+    border-bottom: none;
+}
+
+.inline-auth-box {
+    background-color: @m3_surface_mid;
+    border-radius: 12px;
+    padding: 10px 12px;
+    margin: 4px 10px 8px 10px;
+}
+
+.wifi-meta-icon {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    color: @m3_on_surface_variant;
+}
+
+.wifi-meta-icon.saved {
+    color: @m3_primary;
+}
+
+.kv-row {
+    padding: 6px 0;
+    border-bottom: 1px solid alpha(@m3_outline_variant, 0.2);
+}
+
+.kv-key {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    color: @m3_on_surface_variant;
+}
+
+.kv-val {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12px;
+    font-weight: 600;
+    color: @m3_on_surface;
+}
+
+.qr-box {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 10px;
+}
+
+button.badge-auto {
+    background-image: none;
+    background-color: @m3_primary_container;
+    color: @m3_on_primary_container;
+    border: none;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    font-weight: bold;
+}
+
+button.badge-auto-off {
+    background-image: none;
+    background-color: @m3_surface_high;
+    color: @m3_on_surface_variant;
+    border: none;
+    border-radius: 999px;
+    padding: 3px 10px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+}

@@ -1,0 +1,17 @@
+/* Inherits @m3_* tokens from themes/default/colors.css */
+
+window.brightness-window {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+.brightness-pill {
+    background-color: alpha(@m3_surface_card, 0.88);
+    border: 1px solid alpha(@m3_primary, 0.22);
+    border-radius: 28px;
+    padding: 10px;
+    box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 alpha(@m3_primary, 0.10);
+}

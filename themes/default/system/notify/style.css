@@ -1,0 +1,60 @@
+/* ==========================================
+   HYPRCOOL - BUBBLING NOTIFICATION TOAST
+   Inherits @m3_* tokens from themes/default/colors.css
+   ========================================== */
+
+window.notify-window {
+    background: transparent;
+}
+
+.notify-pill {
+    background-color: alpha(@m3_surface_card, 0.94);
+    border: 1px solid alpha(@m3_primary, 0.28);
+    border-radius: 22px;
+    padding: 10px 14px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+    transition: border-radius 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+                padding 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+                background-color 180ms ease;
+}
+
+.notify-pill.compact {
+    border-radius: 999px;
+    padding: 6px 12px;
+}
+
+.notify-icon-badge {
+    min-width: 34px;
+    min-height: 34px;
+    border-radius: 999px;
+    background-color: @m3_primary_container;
+    color: @m3_primary_bright;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 15px;
+}
+
+.notify-app {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 10.5px;
+    font-weight: 700;
+    color: @m3_primary_bright;
+}
+
+.notify-time {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 10px;
+    color: @m3_on_surface_variant;
+}
+
+.notify-summary {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 12.5px;
+    font-weight: 700;
+    color: @m3_on_surface;
+}
+
+.notify-body {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 11px;
+    color: @m3_on_surface_variant;
+}

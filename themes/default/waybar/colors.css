@@ -1,0 +1,221 @@
+/* =========================================================
+   HYPRCOOL - DYNAMIC ISLAND
+   Synced with themes/default/colors.css (Material 3 palette)
+   ========================================================= */
+
+@import "../colors.css";
+
+* {
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    font-family: "JetBrainsMono Nerd Font", sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+}
+
+/* Transparent outer bar so only the centered Dynamic Island is visible */
+window#waybar {
+    background-color: transparent;
+    color: @m3_on_surface;
+    border: none;
+    box-shadow: none;
+    transition: opacity 200ms cubic-bezier(0.2, 0.0, 0.0, 1.0);
+}
+
+window#waybar.hidden {
+    opacity: 0.2;
+}
+
+/* Centered Floating Dynamic Island Capsule */
+.modules-center {
+    background: linear-gradient(
+        180deg,
+        alpha(@m3_surface, 0.92),
+        alpha(@m3_surface_low, 0.96)
+    );
+    border: 1px solid alpha(@m3_primary, 0.24);
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin: 2px 0 6px 0;
+    transition: all 220ms cubic-bezier(0.2, 0.0, 0.0, 1.0);
+}
+
+/* Strip away individual container chrome */
+#custom-launcher,
+#clock,
+#mpris,
+#workspaces,
+#status,
+#custom-power {
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    border-radius: 999px;
+}
+
+/* Launcher Icon */
+#custom-launcher {
+    padding: 0 8px 0 6px;
+    font-size: 14.5px;
+    color: @m3_primary;
+    transition: all 160ms ease;
+}
+
+#custom-launcher:hover {
+    background-color: alpha(@m3_primary, 0.14);
+    color: @m3_on_primary_container;
+}
+
+/* Clock */
+#clock {
+    padding: 0 10px 0 8px;
+    color: @m3_on_surface;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    transition: all 160ms ease;
+}
+
+#clock:hover {
+    background-color: alpha(@m3_primary, 0.12);
+    color: @m3_primary;
+}
+
+/* Dynamic Media Pill (auto-hides when nothing is playing) */
+#mpris {
+    padding: 0 10px;
+    margin: 0 2px;
+    color: alpha(@m3_on_surface, 0.90);
+    font-weight: 500;
+    background-color: alpha(@m3_surface_mid, 0.55);
+    border: 1px solid alpha(@m3_primary, 0.14);
+    transition: all 200ms cubic-bezier(0.2, 0.0, 0.0, 1.0);
+}
+
+#mpris.playing {
+    color: @m3_on_surface;
+}
+
+#mpris.paused {
+    color: alpha(@m3_on_surface_variant, 0.75);
+}
+
+#mpris:hover {
+    background-color: alpha(@m3_primary, 0.16);
+    border-color: alpha(@m3_primary, 0.30);
+    color: @m3_primary;
+}
+
+/* Workspaces: Subtle numbers + glowing wallpaper-accent active pill */
+#workspaces {
+    padding: 0 6px;
+    margin: 0 2px;
+}
+
+#workspaces button {
+    padding: 0 7px;
+    margin: 2px 2px;
+    min-width: 22px;
+    min-height: 24px;
+    border-radius: 999px;
+    background-color: transparent;
+    color: alpha(@m3_on_surface_variant, 0.60);
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 200ms cubic-bezier(0.2, 0.0, 0.0, 1.0);
+}
+
+#workspaces button.empty {
+    color: alpha(@m3_on_surface_variant, 0.34);
+}
+
+#workspaces button:hover {
+    background-color: alpha(@m3_primary, 0.16);
+    color: @m3_on_surface;
+}
+
+#workspaces button.active {
+    min-width: 34px;
+    padding: 0 11px;
+    background: linear-gradient(135deg, @m3_primary, @m3_primary_bright);
+    color: @m3_on_primary;
+    font-weight: 800;
+    box-shadow: 0 2px 10px alpha(@m3_primary, 0.35);
+}
+
+#workspaces button.urgent {
+    background-color: @m3_error;
+    color: @m3_on_error;
+}
+
+/* Status Group */
+#status {
+    padding: 0 4px 0 6px;
+}
+
+#custom-drawer,
+#battery {
+    padding: 0 7px;
+    margin: 2px 1px;
+    min-height: 24px;
+    border-radius: 999px;
+    background-color: transparent;
+    font-size: 13.5px;
+    transition: background-color 150ms ease, color 150ms ease;
+}
+
+#custom-drawer {
+    color: @m3_primary;
+}
+
+#battery {
+    color: @m3_success;
+}
+
+#custom-drawer:hover,
+#battery:hover {
+    background-color: alpha(@m3_primary, 0.14);
+}
+
+#battery.charging,
+#battery.plugged {
+    color: @m3_success;
+}
+
+#battery.warning:not(.charging) {
+    color: @m3_primary;
+}
+
+#battery.critical:not(.charging) {
+    color: @m3_error;
+}
+
+/* Power Button */
+#custom-power {
+    padding: 0 8px 0 6px;
+    margin: 2px 0 2px 2px;
+    min-height: 24px;
+    font-size: 13.5px;
+    color: alpha(@m3_error, 0.88);
+    transition: all 150ms ease;
+}
+
+#custom-power:hover {
+    background-color: alpha(@m3_error, 0.16);
+    color: @m3_error;
+}
+
+/* Tooltip */
+tooltip {
+    background-color: alpha(@m3_surface, 0.96);
+    color: @m3_on_surface;
+    border: 1px solid alpha(@m3_primary, 0.28);
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+}
+
+tooltip label {
+    padding: 6px 10px;
+    color: @m3_on_surface;
+}

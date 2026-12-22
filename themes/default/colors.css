@@ -1,0 +1,23 @@
+/* Common Material 3 palette tokens for themes/default (mode: adaptive-dark) */
+@define-color m3_surface #1a1a1a;
+@define-color m3_surface_card #1a1a1a;
+@define-color m3_surface_low #242424;
+@define-color m3_surface_mid #2e2e2e;
+@define-color m3_surface_high #383838;
+@define-color m3_primary #be5c43;
+@define-color m3_primary_bright #d08a78;
+@define-color m3_on_primary #ffffff;
+@define-color m3_primary_container #4c332c;
+@define-color m3_primary_container_hover #5b382f;
+@define-color m3_on_primary_container #d9a092;
+@define-color m3_secondary #c68676;
+@define-color m3_secondary_container #483a36;
+@define-color m3_on_surface #f2f2f2;
+@define-color m3_on_surface_variant #a8a8a8;
+@define-color m3_selected_bg #432f2a;
+@define-color m3_outline_variant #404040;
+@define-color m3_error #f2b8b5;
+@define-color m3_on_error #1a1a1a;
+@define-color m3_error_container #4a2c2e;
+@define-color m3_success #81c995;
+@define-color m3_success_container #263d2d;
