@@ -1,4 +1,4 @@
-# HYPRCOOL RING LOG | MAX=200 | NEXT=39
+# HYPRCOOL RING LOG | MAX=200 | NEXT=40
 [2026-12-22 14:56:02] [airplane] rfkill event stream ended; retrying
 [2026-12-22 14:56:02] [volume] PulseAudio subscription ended; reconnecting
 [2026-12-22 14:56:03] [trackpad] Trackpad listener stopped
@@ -37,8 +37,8 @@
 [2026-12-22 20:27:40] [launch] Daemon dispatch: toggle settings (PID 1464)
 [2026-12-22 20:27:40] [launch] Daemon dispatch: toggle settings (PID 1464)
 [2026-12-22 20:27:42] [launch] Daemon dispatch: toggle drawer (PID 1464)
+[2026-12-22 20:36:57] [launch] Daemon dispatch: toggle appdrawer (PID 1464)
 >>> ==================== [CURRENT LOG POINTER] ==================== <<<
-[2026-12-21 21:14:04] [theme-palette] Set palette: adaptive-dark
 [2026-12-21 21:14:54] [launch] Daemon dispatch: toggle settings (PID 2198961)
 [2026-12-21 21:17:06] [launch] Daemon dispatch: toggle appdrawer (PID 2198961)
 [2026-12-21 21:18:38] [launch] Daemon dispatch: toggle appdrawer (PID 2198961)
