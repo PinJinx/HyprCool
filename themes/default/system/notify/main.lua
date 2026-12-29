@@ -227,6 +227,10 @@ local app = Gtk.Application({
 	flags = Gio.ApplicationFlags.NON_UNIQUE,
 })
 
+local active_dir_monitor = nil
+local active_dbus_owner = nil
+local active_dbus_reg = nil
+
 app.on_activate = function(application)
 	-- Hold application alive in background even when toast window is hidden
 	application:hold()
@@ -470,12 +474,12 @@ app.on_activate = function(application)
 	pill:add_controller(click)
 
 	-- Zero-CPU inotify directory monitor on hyprcool-notifications.json
-	-- Keep monitor in module-level / upvalue ref so Lua GC never collects it.
+	-- Keep monitor in module-level ref so Lua GC never collects it.
 	local notif_dir = GLib.path_get_dirname(NOTIF_FILE)
 	local notif_base = GLib.path_get_basename(NOTIF_FILE)
 	local dir_file = Gio.File.new_for_path(notif_dir)
 	local dir_monitor = dir_file:monitor_directory(Gio.FileMonitorFlags.NONE, nil)
-	application._notif_monitor = dir_monitor
+	active_dir_monitor = dir_monitor
 	local debounce_source = nil
 
 	local function on_file_updated()
@@ -515,6 +519,96 @@ app.on_activate = function(application)
 				debounce_source = nil
 				on_file_updated()
 				return GLib.SOURCE_REMOVE
+			end)
+		end
+	end
+
+	-- Own org.freedesktop.Notifications on session bus if no daemon owns it
+	-- so notify-send returns immediately without hanging or triggering fallback daemons.
+	local dbus_xml = [[
+<node>
+  <interface name="org.freedesktop.Notifications">
+    <method name="GetCapabilities"><arg type="as" name="capabilities" direction="out"/></method>
+    <method name="Notify">
+      <arg type="s" name="app_name" direction="in"/>
+      <arg type="u" name="replaces_id" direction="in"/>
+      <arg type="s" name="app_icon" direction="in"/>
+      <arg type="s" name="summary" direction="in"/>
+      <arg type="s" name="body" direction="in"/>
+      <arg type="as" name="actions" direction="in"/>
+      <arg type="a{sv}" name="hints" direction="in"/>
+      <arg type="i" name="expire_timeout" direction="in"/>
+      <arg type="u" name="id" direction="out"/>
+    </method>
+    <method name="CloseNotification"><arg type="u" name="id" direction="in"/></method>
+    <method name="GetServerInformation">
+      <arg type="s" name="name" direction="out"/>
+      <arg type="s" name="vendor" direction="out"/>
+      <arg type="s" name="version" direction="out"/>
+      <arg type="s" name="spec_version" direction="out"/>
+    </method>
+  </interface>
+</node>]]
+	local node_info = Gio.DBusNodeInfo.new_for_xml(dbus_xml)
+	local iface_info = node_info and node_info:lookup_interface("org.freedesktop.Notifications")
+	local next_nid = 1
+
+	if iface_info then
+		local ok_bus, conn = pcall(Gio.bus_get_sync, Gio.BusType.SESSION, nil)
+		if ok_bus and conn then
+			active_dbus_reg = conn:register_object(
+				"/org/freedesktop/Notifications",
+				iface_info,
+				LG.GObject.Closure(function(_, _, _, _, method_name, parameters, invocation)
+					if method_name == "GetCapabilities" then
+						invocation:return_value(GLib.Variant("(as)", { { "body", "persistence" } }))
+					elseif method_name == "GetServerInformation" then
+						invocation:return_value(GLib.Variant("(ssss)", { "HyprCool", "HyprCool", "1.0", "1.2" }))
+					elseif method_name == "CloseNotification" then
+						invocation:return_value(nil)
+					elseif method_name == "Notify" then
+						local app_name = parameters:get_child_value(0):get_string() or "Notification"
+						local replaces_id = parameters:get_child_value(1):get_uint32()
+						local summary = parameters:get_child_value(3):get_string() or ""
+						local body = parameters:get_child_value(4):get_string() or ""
+						local nid = replaces_id > 0 and replaces_id or next_nid
+						if replaces_id == 0 then
+							next_nid = next_nid + 1
+						end
+						invocation:return_value(GLib.Variant("(u)", { nid }))
+						if summary ~= "" or body ~= "" then
+							local notif = {
+								id = nid,
+								app = app_name ~= "" and app_name or "Notification",
+								summary = summary,
+								body = body,
+								time = os.date("%H:%M"),
+							}
+							last_seen_id = nid
+							last_seen_sig = notif.app .. "\0" .. notif.summary .. "\0" .. notif.body
+							check_dnd_async(function(dnd_on)
+								if not dnd_on then
+									show_toast(notif)
+								end
+							end)
+						end
+					end
+				end),
+				nil,
+				nil
+			)
+			pcall(function()
+				conn:call_sync(
+					"org.freedesktop.DBus",
+					"/org/freedesktop/DBus",
+					"org.freedesktop.DBus",
+					"RequestName",
+					GLib.Variant("(su)", { "org.freedesktop.Notifications", 0 }),
+					nil,
+					Gio.DBusCallFlags.NONE,
+					-1,
+					nil
+				)
 			end)
 		end
 	end

@@ -50,8 +50,10 @@ items = load_items()
 if not os.path.isfile(out_path):
     save_items(items)
 
+import shutil
+dbus_cmd = ["stdbuf", "-oL"] if shutil.which("stdbuf") else []
 proc = subprocess.Popen(
-    [
+    dbus_cmd + [
         "dbus-monitor",
         "--session",
         "interface='org.freedesktop.Notifications',member='Notify'",

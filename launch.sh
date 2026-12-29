@@ -9,6 +9,15 @@ if [[ -f "$SCRIPT_DIR/scripts/log.sh" ]]; then
   source "$SCRIPT_DIR/scripts/log.sh"
 fi
 
+is_pid_alive() {
+  local pid="${1:-}"
+  [[ -n "$pid" ]] || return 1
+  kill -0 "$pid" 2>/dev/null || return 1
+  local st
+  st="$(ps -p "$pid" -o stat= 2>/dev/null || true)"
+  [[ -n "$st" && "${st:0:1}" != "Z" ]]
+}
+
 log_event() {
   if declare -F hyprcool_log >/dev/null 2>&1; then
     hyprcool_log "launch" "$*"
@@ -102,7 +111,7 @@ if [[ "${1:-}" == "--power" || "${1:-}" == "--wifi" || "${1:-}" == "--settings" 
     if [[ -f "$daemon_pid_file" ]]; then
       daemon_pid=""
       read -r daemon_pid <"$daemon_pid_file" || true
-      if [[ -n "${daemon_pid:-}" ]] && kill -0 "$daemon_pid" 2>/dev/null; then
+      if is_pid_alive "${daemon_pid:-}"; then
         cmd="toggle $comp_name"
         if [[ "$1" == "--wifi" || "$1" == "--bluetooth" || "$1" == "--display" ]]; then
           cmd="toggle settings ${1#--}"
@@ -119,7 +128,7 @@ if [[ "${1:-}" == "--power" || "${1:-}" == "--wifi" || "${1:-}" == "--settings" 
   if [[ -f "$comp_pid_file" ]]; then
     old_pid=""
     read -r old_pid <"$comp_pid_file" || true
-    if [[ -n "${old_pid:-}" ]] && kill -0 "$old_pid" 2>/dev/null; then
+    if is_pid_alive "${old_pid:-}"; then
       log_event "Toggling $comp_name (PID $old_pid, resident=$is_resident)"
       if [[ "$is_resident" == true ]]; then
         kill -USR1 "$old_pid" 2>/dev/null || true
@@ -276,8 +285,18 @@ prewarm_component() {
   fi
   pkill -f "$target" 2>/dev/null || true
 
-  LD_PRELOAD="$lib${LD_PRELOAD:+:$LD_PRELOAD}" lua "$target" --hidden >/dev/null 2>&1 </dev/null &
-  echo "$!" >"$pid_file"
+  if command -v setsid >/dev/null 2>&1; then
+    LD_PRELOAD="$lib${LD_PRELOAD:+:$LD_PRELOAD}" setsid -f lua "$target" --hidden >/dev/null 2>&1 </dev/null
+    sleep 0.05
+    local new_pid
+    new_pid="$(pgrep -fn "$target" 2>/dev/null || true)"
+    if [[ -n "$new_pid" ]]; then
+      echo "$new_pid" >"$pid_file"
+    fi
+  else
+    LD_PRELOAD="$lib${LD_PRELOAD:+:$LD_PRELOAD}" lua "$target" --hidden >/dev/null 2>&1 </dev/null &
+    echo "$!" >"$pid_file"
+  fi
 }
 
 start_daemon() {
@@ -315,10 +334,19 @@ start_daemon() {
   done
 
   if [[ "$(should_preload appdrawer true)" == true || "$(should_preload drawer true)" == true || "$(should_preload settings true)" == true || "$(should_preload wallpaper false)" == true ]]; then
-    LD_PRELOAD="$lib${LD_PRELOAD:+:$LD_PRELOAD}" lua "$daemon_script" >/dev/null 2>&1 </dev/null &
-    echo "$!" >"$daemon_pid_file"
-    echo "HyprCool: Started shared daemon (PID $!)"
-    log_event "Started shared daemon (PID $!)"
+    if command -v setsid >/dev/null 2>&1; then
+      LD_PRELOAD="$lib${LD_PRELOAD:+:$LD_PRELOAD}" setsid -f lua "$daemon_script" >/dev/null 2>&1 </dev/null
+    else
+      LD_PRELOAD="$lib${LD_PRELOAD:+:$LD_PRELOAD}" lua "$daemon_script" >/dev/null 2>&1 </dev/null &
+    fi
+    sleep 0.05
+    local new_dpid
+    new_dpid="$(pgrep -fn "$daemon_script" 2>/dev/null || true)"
+    if [[ -n "$new_dpid" ]]; then
+      echo "$new_dpid" >"$daemon_pid_file"
+      echo "HyprCool: Started shared daemon (PID $new_dpid)"
+      log_event "Started shared daemon (PID $new_dpid)"
+    fi
   fi
 }
 

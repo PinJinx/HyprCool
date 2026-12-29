@@ -907,14 +907,14 @@ app.on_activate = function(application)
 			notif_count_lbl:set_label("Notification center offline")
 			notif_expand_btn:set_visible(false)
 			notif_card:set_visible(false)
-			notif_scroll:set_vscrollbar_policy(Gtk.PolicyType.NEVER)
+			notif_scroll:set_policy(Gtk.PolicyType.NEVER, Gtk.PolicyType.NEVER)
 			notif_scroll:set_max_content_height(-1)
 		else
 			notif_open_btn:set_label("Open")
 			if #items == 0 then
 				notif_expand_btn:set_visible(false)
 				notif_card:set_visible(false)
-				notif_scroll:set_vscrollbar_policy(Gtk.PolicyType.NEVER)
+				notif_scroll:set_policy(Gtk.PolicyType.NEVER, Gtk.PolicyType.NEVER)
 				notif_scroll:set_max_content_height(-1)
 				local msg = state.notif_count > 0
 						and (state.notif_count .. " unread notification" .. (state.notif_count == 1 and "" or "s"))
@@ -927,7 +927,7 @@ app.on_activate = function(application)
 				local has_more = #items > 3
 				local limit = (notif_expanded or not has_more) and #items or 3
 
-				notif_scroll:set_vscrollbar_policy(Gtk.PolicyType.AUTOMATIC)
+				notif_scroll:set_policy(Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC)
 				if notif_expanded and has_more then
 					notif_scroll:set_max_content_height(get_expanded_notif_height())
 					notif_expand_btn:set_label("Show less  ▴")
